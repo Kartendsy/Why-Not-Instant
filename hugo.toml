@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://wni-five.vercel.app'
 locale = 'en-us'
 title = 'WNI - Why Not Instant'
 theme = 'PaperMod'
