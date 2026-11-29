@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tech on WNI - Why Not Instant</title>
+    <link>http://localhost:1313/tags/tech/</link>
+    <description>Recent content in Tech on WNI - Why Not Instant</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 29 Nov 2026 14:50:03 +0700</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/tech/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PipeX</title>
+      <link>http://localhost:1313/mods/pipex/</link>
+      <pubDate>Sun, 29 Nov 2026 14:50:03 +0700</pubDate>
+      <guid>http://localhost:1313/mods/pipex/</guid>
+      <description>Deskripsi singkat mod untuk preview card.</description>
+    </item>
+  </channel>
+</rss>

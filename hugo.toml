@@ -1,0 +1,84 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'WNI - Why Not Instant'
+theme = 'PaperMod'
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+
+[params]
+env = "production"
+title = "WNI - Why Not Instant"
+description = "Lightweight, zero-bloat Minecraft mods for CleanroomMC & Forge."
+author = "Why Not Instant"
+defaultTheme = "dark"
+ShowReadingTime = true
+ShowShareButtons = false
+ShowPostNavLinks = true
+ShowBreadCrumbs = true
+ShowCodeCopyButtons = true
+ShowToc = true
+
+[params.profileMode]
+enabled = true
+title = "Why Not Instant (WNI)"
+subtitle = "High-performance, no-bloat Minecraft mods for 1.12.2 (CleanroomMC) & 1.7.10."
+imageUrl = "/images/logo-wni.png"
+imageWidth = 120
+imageHeight = 120
+imageTitle = "WNI Logo"
+
+[[params.profileMode.buttons]]
+name = "Browse Mods"
+url = "/mods"
+
+[[params.profileMode.buttons]]
+name = "Archives"
+url = "/archives"
+
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/Kartendsy"
+
+[[params.socialIcons]]
+name = "codeberg"
+url = "https://codeberg.org/Sucat"
+
+[[params.socialIcons]]
+name = "curseforge"
+url = "https://www.curseforge.com/"
+
+[[params.socialIcons]]
+name = "modrinth"
+url = "https://modrinth.com/"
+
+[menu]
+[[menu.main]]
+identifier = "mods"
+name = "Mods"
+url = "/mods/"
+weight = 10
+
+[[menu.main]]
+identifier = "archives"
+name = "Archives"
+url = "/archives/"
+weight = 20
+
+[[menu.main]]
+identifier = "search"
+name = "Search"
+url = "/search/"
+weight = 30
+
+[[menu.main]]
+identifier = "tags"
+name = "Tags"
+url = "/tags/"
+weight = 40
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
