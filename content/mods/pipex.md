@@ -15,9 +15,7 @@ description = "PipeX is a lightweight, performance-friendly logistics mod"
 PipeX is a lightweight, performance-friendly logistics mod for Minecraft 1.12.2 (Forge & CleanroomMC). Inspired by Pipez, it focuses purely on clean, reliable transport for Items, Fluids, and Forge Energy (FE) without unnecessary bloat, complex GUIs, or heavy tick overhead.
 
 ## Downloads & Source
-- **CurseForge:** [Download](https://curseforge.com)
-- **Modrinth:** [Download](https://modrinth.com)
-- **Source Code:** [Codeberg](https://codeberg.org/Sucat) / [GitHub](https://github.com/Kartendsy)
+- **Mod:** [Download](https://github.com/Kartendsy/PipeX/releases/download/Dev/pipex-0.0.1-dev.1.jar)
 
 ## Features
 - Three Dedicated Pipe Types:
